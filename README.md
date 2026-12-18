@@ -19,7 +19,6 @@
 - 💼 Software Engineer at **Expedia Group** on the **pricing platform**: backend services that price lodging and car rentals at scale
 - 🚦 Deep into **API gateway internals** and **dynamic, per-client rate limiting** (Redis, circuit breakers, bulkheads)
 - 📝 Writing **design docs and architecture deep dives**: threading models, rate limiting, observability
-- 📟 On the **production on-call rotation**: incident investigation with Datadog and Splunk
 - 🧑‍💻 Conducting **DSA interview rounds** for engineering hiring
 
 <br clear="right" />
@@ -39,7 +38,7 @@
 <td width="50%" valign="top">
 
 **🏗️ Systems**
-- HLD / LLD and distributed-systems papers (Dynamo & friends)
+- HLD / LLD and distributed-systems papers (Dynamo)
 - Java concurrency and virtual threads
 - Database storage and indexing internals
 
